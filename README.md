@@ -63,19 +63,6 @@ The five MAX7219 LED matrix modules are connected in a daisy-chain configuration
 - SPI
 - ESP32 WiFi Library
 
-## Project Photographs
-
-### Prototype
-
-![LED Matrix Clock Prototype](Images/prototype.jpg)
-
-### Circuit Diagram
-
-![LED Matrix Clock Circuit](Images/circuit_diagram.jpg)
-
-## Project Demonstration
-
-[Watch the LED Matrix Clock Demonstration](ADD_YOUR_VIDEO_LINK_HERE)
 
 ## Source Code
 
